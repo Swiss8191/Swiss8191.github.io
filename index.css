@@ -453,12 +453,12 @@ body:not(.user-is-tabbing) a:focus {
 }
 
 .work__box:not(:last-child) {
-    margin-bottom: 25rem;
+    margin-bottom: 10rem;
 }
 
 @media(max-width: 500px) {
     .work__box:not(:last-child) {
-        margin-bottom: 20rem;
+        margin-bottom: 8rem;
     }
 }
 
@@ -468,11 +468,10 @@ body:not(.user-is-tabbing) a:focus {
 }
 
 .work__text {
-    flex: 0 0 30%;
+    flex: 0 0 45%;
 }
 
 .work__list {
-    /* list-style-type: square; */
     list-style-position: inside;
     margin-bottom: var(--gutter-normal);
 }
@@ -490,12 +489,15 @@ body:not(.user-is-tabbing) a:focus {
 
 .work__image-box {
     margin-bottom: var(--gutter-normal);
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 @media(min-width: 901px) {
     .work__image-box {
         flex: 1;
-        margin: 0 0 0 10rem;
+        margin: 0 0 0 8rem;
     }
 }
 
@@ -516,8 +518,15 @@ body:not(.user-is-tabbing) a:focus {
 }
 
 .client__logo {
-    height: 6.5rem;
-    max-width: 18rem;
+    width: 100%;
+    max-width: 24rem;
+    height: auto;
+    max-height: 16rem;
+    object-fit: contain;
+}
+
+#clients .work__box:not(:last-child) {
+    margin-bottom: 6rem;
 }
 
 @media(max-width: 1240px) {
