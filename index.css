@@ -39,7 +39,7 @@
     --white: #f0faff;     
     --white-1: #cce7f0;  
 
-    --container-max-width: 1180px;
+    --container-max-width: 1440px;
     --container-normal-width: 800px;
     --container-medium-width: 700px; 
     --container-small-width: 500px;
@@ -82,7 +82,7 @@ body {
 
 @media(max-width: 1340px) {
     .row {
-        max-width: 1100px;
+        max-width: 92%;
     }
 }
 
@@ -454,24 +454,16 @@ body:not(.user-is-tabbing) a:focus {
 .work__boxes {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: 3.5rem;
+    gap: 4rem;
 }
 
 .work__box {
     display: flex;
     flex-direction: column-reverse;
     justify-content: space-between;
-    background: rgba(72, 229, 229, 0.04);
-    border: 1px solid rgba(72, 229, 229, 0.16);
-    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 10px;
     padding: 3rem;
-    transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
-}
-
-.work__box:hover {
-    transform: translateY(-4px);
-    background: rgba(72, 229, 229, 0.07);
-    border-color: rgba(72, 229, 229, 0.45);
 }
 
 .work__text {
@@ -499,7 +491,7 @@ body:not(.user-is-tabbing) a:focus {
 .work__links {
     display: flex;
     align-items: center;
-    margin-top: auto; 
+    margin-top: auto;
 }
 
 .work__code {
@@ -551,22 +543,19 @@ body:not(.user-is-tabbing) a:focus {
 }
 
 .exp__card {
-    background: rgba(72, 229, 229, 0.04);
-    border: 1px solid rgba(72, 229, 229, 0.18);
-    border-left: 3px solid var(--pink);
+    border: 1px solid rgba(255, 255, 255, 0.08);
     border-radius: 10px;
     padding: 3rem;
     display: flex;
     flex-direction: column;
     gap: 1.5rem;
-    transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
 }
 
-.exp__card:hover {
+/* .exp__card:hover {
     transform: translateY(-4px);
     background: rgba(72, 229, 229, 0.08);
     border-color: rgba(72, 229, 229, 0.45);
-}
+} */
 
 .exp__header {
     display: flex;
