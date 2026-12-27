@@ -239,15 +239,21 @@ body:not(.user-is-tabbing) a:focus {
     transition: all 0.2s cubic-bezier(1, 0.68, 0.16, 0.9);
 }
 
+.btn:hover::after,
+.btn:focus::after {
+    right: 0;
+    background: var(--pink);
+}
+
 .btn:hover,
-.btn:focus,
-.link__text:hover,
-.link__text:focus {
+.btn:focus {
     color: var(--black);
 }
 
 .btn--pink {
+    background: var(--pink);
     color: var(--black);
+    transition: all 0.2s;
 }
 
 .btn--pink::after {
@@ -256,6 +262,7 @@ body:not(.user-is-tabbing) a:focus {
 
 .btn--pink:hover,
 .btn--pink:focus {
+    background: transparent;
     color: var(--white);
 }
 
@@ -289,6 +296,11 @@ body:not(.user-is-tabbing) a:focus {
 .link__text:focus:after {
     right: 0;
     background: var(--pink);
+}
+
+.link__text:hover,
+.link__text:focus {
+    color: var(--black);
 }
 
 .link__text span {
